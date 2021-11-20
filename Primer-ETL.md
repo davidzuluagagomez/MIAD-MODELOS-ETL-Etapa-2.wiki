@@ -3,7 +3,7 @@
 
 ### Diagrama del proceso ETL
 El proceso ETL puede representarse con el siguiente diagrama:
-![png](https://github.com/MIAD-Modelo-Datos/E40_202115/blob/main/images/etl/diagrama_etl.JPG)
+![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/etl/diagrama_etl.jfif)
 
 ### Parte 1: Carga de datos
 #### Importar las librerias
