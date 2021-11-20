@@ -5,4 +5,5 @@
 ### Semana 4
 * [Proceso ETL](Primer-ETL)
 ### Semana 6
+* [Modelo Multidimensional con Historia](Modelo-Multidimensional-con-Historia)
 * [Proceso ETL Etapa 2](ETL-Etapa-2)
