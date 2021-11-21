@@ -103,4 +103,23 @@ CREATE TABLE fact_vuelo (
 ```
 
 ### Vista de las tablas creadas
+#### Empresa
 ![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/etl/Top20Empresa.JPG)
+
+#### Fecha
+![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/etl/Top20Fecha.JPG)
+
+#### Tipo Equipo
+![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/etl/Top20TipoEquipo.JPG)
+
+#### Tipo Vuelo
+![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/etl/Top20TipoVuelo.JPG)
+
+#### Centro Poblado
+![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/etl/Top20CentroPoblado.JPG)
+
+#### Aeropuerto
+![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/etl/Top20Aeropuerto.JPG)
+
+#### Tabla de Hechos: Vuelos
+![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/etl/Top20FactVuelo.JPG)
