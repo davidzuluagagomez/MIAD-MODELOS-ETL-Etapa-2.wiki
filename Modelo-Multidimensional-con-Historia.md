@@ -109,7 +109,7 @@ CREATE TABLE aeropuertohistoria (
 	fecha_construccion_anterior VARCHAR(255),
 	ano_actual VARCHAR(255),
 	ano_anterior VARCHAR(255),
-	FOREIGN KEY (sigla) REFERENCES aeropuerto(sigla)
+        PRIMARY KEY (aeropuertohistoria_key)
 
 );
 ```
