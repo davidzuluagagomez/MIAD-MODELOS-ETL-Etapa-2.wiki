@@ -100,6 +100,18 @@ CREATE TABLE fact_vuelo (
     FOREIGN KEY (date_key) REFERENCES fecha(date),
     FOREIGN KEY (tipo_vuelo_key) REFERENCES tipo_vuelo(tipo_vuelo_key),
     FOREIGN KEY (empresa_key) REFERENCES empresa(empresa_key));
+
+CREATE TABLE aeropuertohistoria (
+
+	aeropuertohistoria_key INT NOT NULL,
+	sigla VARCHAR(255),
+	fecha_construccion_actual VARCHAR(255),
+	fecha_construccion_anterior VARCHAR(255),
+	ano_actual VARCHAR(255),
+	ano_anterior VARCHAR(255),
+	FOREIGN KEY (sigla) REFERENCES aeropuerto(sigla)
+
+);
 ```
 
 ### Vista de las tablas creadas
