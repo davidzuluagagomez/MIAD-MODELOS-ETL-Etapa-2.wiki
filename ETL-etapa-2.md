@@ -429,3 +429,16 @@ WITH
     ROWTERMINATOR = '\n'   --Use to shift the control to next row
 )
 ```
+
+## Estadísticas descriptivas de las tablas
+### Aeropuerto
+![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/stats/AeropuertosStats.JPG)
+
+### Cobertura (Centros Poblados)
+![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/stats/CoberturaStats.JPG)
+
+### Vuelos(Tabla de hechos)
+![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/stats/HechoVueloStats.JPG)
+
+### Fecha
+![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/stats/FechaStats.JPG)
