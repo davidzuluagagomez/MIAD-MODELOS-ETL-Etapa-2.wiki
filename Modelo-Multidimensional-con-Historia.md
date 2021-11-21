@@ -61,7 +61,7 @@ CREATE TABLE aeropuerto(
 	gcd_departamento VARCHAR(255),
 	gcd_municipio VARCHAR(255),
 	Ano VARCHAR(255),
-    PRIMARY KEY(aeropuerto_key));
+        PRIMARY KEY(aeropuerto_key));
 
 CREATE TABLE centro_poblado(
     centro_poblado_key INT NOT NULL,
@@ -103,15 +103,30 @@ CREATE TABLE fact_vuelo (
 
 CREATE TABLE aeropuertohistoria (
 
-	aeropuertohistoria_key INT NOT NULL,
-	sigla VARCHAR(255),
-	fecha_construccion_actual VARCHAR(255),
-	fecha_construccion_anterior VARCHAR(255),
-	ano_actual VARCHAR(255),
-	ano_anterior VARCHAR(255),
-        PRIMARY KEY (aeropuertohistoria_key)
-
-);
+	historia_key INT NOT NULL,
+	sigla VARCHAR(255) NOT NULL UNIQUE,
+	nombre VARCHAR(255),
+	municipio VARCHAR(255),
+	departamento VARCHAR(255),
+	categoria VARCHAR(255),
+	latitud VARCHAR(255),
+	longitud VARCHAR(255),
+	propietario VARCHAR(255),
+	explotador VARCHAR(255),
+	longitud_pista FLOAT,
+	ancho_pista FLOAT,
+	elevacion FLOAT,
+	resolucion VARCHAR(255),
+	fecha_construccion VARCHAR(255),
+	clase VARCHAR(255),
+	tipo VARCHAR(255),
+	gcd_departamento VARCHAR(255),
+	gcd_municipio VARCHAR(255),
+	Ano VARCHAR(255),
+        vigencia INT,
+        PRIMARY KEY(historia_key),
+        FOREIGN KEY (sigla) REFERENCES aeropuerto(sigla));
+	
 ```
 
 ### Vista de las tablas creadas
