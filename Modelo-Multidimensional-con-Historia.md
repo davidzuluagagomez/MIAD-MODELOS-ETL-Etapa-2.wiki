@@ -103,4 +103,4 @@ CREATE TABLE fact_vuelo (
 ```
 
 ### Vista de las tablas creadas
-![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/historia/Top20Empresa.JPG)
+![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/etl/Top20Empresa.JPG)
