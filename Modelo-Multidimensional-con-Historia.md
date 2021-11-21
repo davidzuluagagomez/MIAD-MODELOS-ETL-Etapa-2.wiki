@@ -131,9 +131,6 @@ CREATE TABLE fact_vuelo (
 #### Tabla de Hechos: Vuelos
 ![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/etl/Top20FactVuelo.JPG)
 
-### Tabla de historia (mini dimension)
-![historia aeropuertos](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/historia/sql-aeropuerto-historia.jpg)
-
 ### Roles a los que va dirigida la información
 
 Este análisis puede estar dirigido a aquellas empresas que se encargan de definir la cantidad de personal requerido por ubicación geografica para dar soporte a la regla de dimensionamiento y definición de temporadas altas y bajas para que posiciones criticas como controladores de tráfico aéreo
