@@ -135,3 +135,6 @@ CREATE TABLE aeropuertohistoria (
 
 #### Tabla de Hechos: Vuelos
 ![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/etl/Top20FactVuelo.JPG)
+
+### Tabla de historia (mini dimension)
+![historia aeropuertos](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/historia/sql-aeropuerto-historia.jpg)
