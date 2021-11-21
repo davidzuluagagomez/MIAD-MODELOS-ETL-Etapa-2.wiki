@@ -138,3 +138,10 @@ CREATE TABLE aeropuertohistoria (
 
 ### Tabla de historia (mini dimension)
 ![historia aeropuertos](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/historia/sql-aeropuerto-historia.jpg)
+
+### Roles a los que va dirigida la información
+
+Este análisis puede estar dirigido a aquellas empresas que se encargan de definir la cantidad de personal requerido por ubicación geografica para dar soporte a la regla de dimensionamiento y definición de temporadas altas y bajas para que posiciones criticas como controladores de tráfico aéreo
+* Por medio de este análisis se puede observar cuales son los meses con mayor cantidad de vuelos y carga
+* Se puede visualizar el aeropuerto por (Por código IATA o Nombre) que mayor trafico tiene en temas de carga y de pasajeros.
+* Se diferencia entre vuelos de origen y vuelos de entrada
