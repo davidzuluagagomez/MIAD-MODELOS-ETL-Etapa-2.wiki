@@ -101,3 +101,6 @@ CREATE TABLE fact_vuelo (
     FOREIGN KEY (tipo_vuelo_key) REFERENCES tipo_vuelo(tipo_vuelo_key),
     FOREIGN KEY (empresa_key) REFERENCES empresa(empresa_key));
 ```
+
+### Vista de las tablas creadas
+![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/historia/Top20Empresa.JPG)
