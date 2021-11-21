@@ -442,3 +442,7 @@ WITH
 
 ### Fecha
 ![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/stats/FechaStats.JPG)
+
+#### Tablero de control
+
+![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/historia/Tablero%20de%20control.jpeg)
