@@ -460,3 +460,9 @@ En padlet se hicieron los comentarios hacia el grupo 8 de su respectivo proceso 
 Padlet/Análisis sin y con manejo de historia Grupo E/Grupo 9.
 
 https://uniandes.padlet.org/miadvirtualmde/svewkvftqdyyzzpp 
+
+![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/etl/Comentarios_1.PNG)
+
+![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/etl/Comentarios_2.PNG)
+
+![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/etl/Comentarios_3.PNG)
