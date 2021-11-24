@@ -452,3 +452,11 @@ Todo El tablero de control que tenemos muestra una evolución de los vuelos año
 Con el tablero de control podemos determinar la relación entre las sillas disponibles y la cantidad de pasajeros a lo largo del tiempo, también se ve la evolución que se tiene con la carga abordo y la carga ofrecida en los aviones, la última nos muestra como casi toda la carga ofrecida ha sido utilizada en estos años.
 
 En la parte superior derecha nos muestra el mapa de Colombia con todos los aeropuertos que se encuentran en el país, vemos como hay una fuerte concentración en la región andina, al seleccionar cada uno de estos puntos, podemos ver cómo cambian todos los demás gráficos de la página 1.
+
+### Comentarios Retroalimentación Grupo 9
+
+En padlet se hicieron los comentarios hacia el grupo 8 de su respectivo proceso ETL Etapa 2, adémas de agregar un pdf con los comentarios en los lugares exactos donde se evidencia oportunidades de mejora; La calificación final cualitativa de este grupo fue **buena**. Se adjunta imágenes y el link donde se pueden encontrar.
+
+Padlet/Análisis sin y con manejo de historia Grupo E/Grupo 9.
+
+https://uniandes.padlet.org/miadvirtualmde/svewkvftqdyyzzpp 
