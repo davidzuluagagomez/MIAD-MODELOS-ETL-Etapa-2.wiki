@@ -8,4 +8,5 @@
 * [Modelo Multidimensional con Historia](Modelo-Multidimensional-con-Historia)
 * [Proceso ETL Etapa 2](ETL-Etapa-2)
 ### Semana 7
-* [Integración de fuentes de datos y propuestas de nuevos análisis  ](Integración-de-fuentes-de-datos-y-propuestas-de-nuevos-análisis)
+* [Integración de fuentes de datos y propuestas de nuevos análisis](Integración-de-fuentes-de-datos-y-propuestas-de-nuevos-análisis)
+* [Detalle de los requerimientos analíticos](Detalle-de-los-requerimientos-analíticos)
