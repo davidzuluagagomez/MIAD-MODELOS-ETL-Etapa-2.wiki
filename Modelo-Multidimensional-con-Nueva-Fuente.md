@@ -28,8 +28,7 @@ CREATE TABLE dim_economica (
    por_pib_com FLOAT,
    por_pib_trans FLOAT,
    coef_gini FLOAT,
-   PRIMARY KEY (id_economica)
-   FOREIGN KEY (departamento) REFERENCES aeropuerto(departamento));
+   PRIMARY KEY (id_economica));
 ```
 
 ### Poblar la tabla en MS SQL server
