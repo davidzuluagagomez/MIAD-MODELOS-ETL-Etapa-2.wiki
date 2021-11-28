@@ -47,3 +47,10 @@ WITH
     ROWTERMINATOR = '\n'   --Use to shift the control to next row
 )
 ```
+
+### Resultados
+![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/nuevas_fuentes/EJEMPLO_DIM_ECONOMICA.JPG)
+
+Vale aclarar que la relación entre la dimensión aeropuerto y la dimensión económica no se realizó explícitamente durante la creación de esta tabla en SQL. Sin embargo, esta relación sigue presente debido a la similitud de los nombres en ambas tablas como se evidencia a continuación:
+![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/nuevas_fuentes/ejemplo_dim_economica2.JPG)
+
