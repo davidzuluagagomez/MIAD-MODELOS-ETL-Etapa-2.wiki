@@ -1,1 +1,0 @@
-Detalle de los requerimientos analíticos
