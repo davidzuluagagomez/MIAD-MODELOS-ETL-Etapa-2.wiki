@@ -24,7 +24,36 @@ La fuente de datos contiene información climatológica de las estaciones de pre
 
 las dos fuentes de datos que utilizaremos para agregar a nuestro modelo ETL serán, la dimensión Económica y dimensión Demográfica.
 
-la cantidad de registros que tienen ambas bases es de 612 observaciones, desagregadas por departamento y año.
+### diccionario Dimensión Económica
+
+|       id      | label                                             | definicion                                                                                                                                                                                                                                                                   | unidades              |
+|:-------------:|---------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------|
+| departamento  | Departamento                                      | Entidad territorial                                                                                                                                                                                                                                                          |                       |
+| ano           | Año                                               | Año en el cual se midió el indicador                                                                                                                                                                                                                                         |                       |
+| pib           | PIB                                               | Valor monetario de todos los bienes y servicios producidos en los departamentos y la nación.                                                                                                                                                                                 | Miles de Millones COP |
+| pib_cap       | PIB per cápita                                    | PIB departamental o nacional dividido en el total de población del departamento o la nación, respectivamente.                                                                                                                                                                | COP                   |
+| pib_trans     | PIB - Transporte, almacenamiento y comunicaciones | Valor monetario de todos los bienes y servicios finales generados por el transporte de personas y objetos, el almacenamiento de productos y por la prestación de servicios de telecomunicaciones                                                                             | Miles de Millones COP |
+| por_pib_com   | % Comercio, reparación, restaurantes y hoteles    | Porcentaje del PIB nacional o departamental generado en el sector comercio, alojamiento, servicios de comida y por concepto de reparación de vehículos del departamento o la nación, respectivamente                                                                         | %                     |
+| por_pib_trans | % Transporte, almacenamiento y comunicaciones     | Porcentaje del PIB nacional o departamental generado por el transporte de personas y objetos, el almacenamiento de productos y por la prestación de servicios de telecomunicaciones del departamento o la nación, respectivamente                                            | %                     |
+| coef_gini     | Coeficiente de Gini                               | Medición del grado de desigualdad de la distribución del ingreso entre los habitantes de la entidad territorial para el periodo de referencia. El coeficiente de Gini es un número entre 0 y 1, en donde 1 representa la perfecta desigualdad y 0 la igualdad en el ingreso. |                       | 
+
+### diccionario dimensión demográfica 
+
+|        id       | label                                                         | definicion                                                                                                                                                    | unidades           |
+|:---------------:|---------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------|
+|   departamento  | Departamento                                                  | Entidad territorial                                                                                                                                           |                    |
+| ano             | Año                                                           | Año en el cual se midió el indicador                                                                                                                          |                    |
+| poblacion_total | Población total                                               | Proyecciones de población construidas por el DANE tomando como base los resultados ajustados de población del Censo 2005 y la conciliación censal 1985 - 2005 |                    |
+| hombres         | Población total hombres                                       | Proyección de población masculina para la entidad territorial                                                                                                 |                    |
+| mujeres         | Población total mujeres                                       | Proyección de población femenina para la entidad territorial                                                                                                  |                    |
+| per_secues      | Número de personas secuestradas                               | Número de personas secuestradas en la entidad territorial                                                                                                     |                    |
+| per_despl       | Número de personas desplazadas                                | Número de personas desplazadas en la entidad territorial                                                                                                      |                    |
+| homicidios      | Tasa de homicidios (por cada 100.000 habitantes)              | Homicidios por cada                                                                                                                                           | 100.000 habitantes |
+| hurtos          | Tasa de hurtos (por cada 100.000 habitantes)                  | Hurtos anuales por cada                                                                                                                                       | 100.000 habitantes |
+| violencia_intra | Tasa de violencia intrafamiliar (por cada 100.000 habitantes) | Casos reportados de violencia intrafamiliar reportados por cada                                                                                               | 100.000 habitantes |
+| inv_trans       | Inversión - Transporte                                        | Inversión obligada reportada por la entidad territorial en el FUT, destinada a transporte.                                                                    | Millones COP       |
+
+las siguientes tablas muestran la cantidad de registros tanto para la dimensión económica como la demográfica
 
 | Dimensión Económica  |     |   
 |:--------------------:|-----|
@@ -35,3 +64,6 @@ la cantidad de registros que tienen ambas bases es de 612 observaciones, desagre
 |:--------------------:|-----|
 |        # Filas       | 612 |
 |      # Columnas      | 11  |
+
+
+
