@@ -132,7 +132,7 @@ for name in df.columns:
     La columna coef_gini tiene 80 valores faltantes de 272: 29.41% de valores faltantes
 
 
-#### Completar valores faltantes con la media
+#### 5. Completar valores faltantes con la media
 
 
 ```python
