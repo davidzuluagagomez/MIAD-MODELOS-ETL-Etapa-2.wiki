@@ -26,10 +26,8 @@ las dos fuentes de datos que utilizaremos para agregar a nuestro modelo ETL ser�
 
 la cantidad de registros que tienen ambas bases es de 612 observaciones, desagregadas por departamento y año.
 
-
-| Dimensión Económica  |
-----------------------
-|    # Filas   | 612   |
-|  # Columnas  | 8     |
-
+| Dimensión Economíca  |     |
+|:--------------------:|-----|
+|        # Filas       | 612 |
+|      # Columnas      | 8   |
 
