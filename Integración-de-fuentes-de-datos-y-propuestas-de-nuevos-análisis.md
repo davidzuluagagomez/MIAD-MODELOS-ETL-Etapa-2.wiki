@@ -24,6 +24,8 @@ La fuente de datos contiene información climatológica de las estaciones de pre
 
 las dos fuentes de datos que utilizaremos para agregar a nuestro modelo ETL serán, la dimensión Económica y dimensión Demográfica.
 
+los datos están desde el año 2003 hasta el 2020 en los 34 departamentos, evidentemente se utilizaran solo los años y departamentos que tenemos en el modelo ETL. 
+
 ### diccionario Dimensión Económica
 
 |       id      | label                                             | definicion                                                                                                                                                                                                                                                                   | unidades              |
