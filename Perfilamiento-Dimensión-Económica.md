@@ -311,17 +311,17 @@ for columna in float_cols:
 
 
     
-![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/tree/main/images/nuevas_fuentes/output_17_0.png)
+![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/nuevas_fuentes/output_17_0.png)
       
-![png](output_17_1.png)
+![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/nuevas_fuentes/output_17_1.png)
     
-![png](output_17_2.png)
+![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/nuevas_fuentes/output_17_2.png)
      
-![png](output_17_3.png)
+![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/nuevas_fuentes/output_17_3.png)
     
-![png](output_17_4.png)
+![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/nuevas_fuentes/output_17_4.png)
    
-![png](output_17_5.png)
+![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/nuevas_fuentes/output_17_5.png)
     
 
 
