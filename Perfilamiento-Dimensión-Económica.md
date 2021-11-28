@@ -176,7 +176,177 @@ df.show(20)
     
 
 
+#### 5. Estadísticas descriptivas de las columnas numéricas
+
+
+```python
+df.toPandas().drop("id_economica", axis = 1).describe()
+```
+
+
+
+
+<div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>year</th>
+      <th>pib</th>
+      <th>pib_cap</th>
+      <th>pib_trans</th>
+      <th>por_pib_com</th>
+      <th>por_pib_trans</th>
+      <th>coef_gini</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>count</th>
+      <td>272.000000</td>
+      <td>272.000000</td>
+      <td>272.00</td>
+      <td>272.000000</td>
+      <td>272.000000</td>
+      <td>272.000000</td>
+      <td>272.000000</td>
+    </tr>
+    <tr>
+      <th>mean</th>
+      <td>2012.500000</td>
+      <td>30906.699219</td>
+      <td>11820710.00</td>
+      <td>1863.393799</td>
+      <td>12.267549</td>
+      <td>6.364834</td>
+      <td>0.510989</td>
+    </tr>
+    <tr>
+      <th>std</th>
+      <td>2.295511</td>
+      <td>87198.179688</td>
+      <td>7712695.50</td>
+      <td>5280.707520</td>
+      <td>6.017344</td>
+      <td>2.258829</td>
+      <td>0.031277</td>
+    </tr>
+    <tr>
+      <th>min</th>
+      <td>2009.000000</td>
+      <td>133.000000</td>
+      <td>3236482.00</td>
+      <td>11.000000</td>
+      <td>3.150000</td>
+      <td>1.710000</td>
+      <td>0.430000</td>
+    </tr>
+    <tr>
+      <th>25%</th>
+      <td>2010.750000</td>
+      <td>3694.250000</td>
+      <td>6850729.25</td>
+      <td>139.000000</td>
+      <td>9.000000</td>
+      <td>5.380000</td>
+      <td>0.500000</td>
+    </tr>
+    <tr>
+      <th>50%</th>
+      <td>2012.500000</td>
+      <td>10069.500000</td>
+      <td>9938392.50</td>
+      <td>591.500000</td>
+      <td>11.830000</td>
+      <td>6.115000</td>
+      <td>0.510990</td>
+    </tr>
+    <tr>
+      <th>75%</th>
+      <td>2014.250000</td>
+      <td>22506.750000</td>
+      <td>13183895.75</td>
+      <td>1529.750000</td>
+      <td>14.300000</td>
+      <td>7.390000</td>
+      <td>0.520000</td>
+    </tr>
+    <tr>
+      <th>max</th>
+      <td>2016.000000</td>
+      <td>635471.000000</td>
+      <td>44901756.00</td>
+      <td>40154.000000</td>
+      <td>39.669998</td>
+      <td>13.980000</td>
+      <td>0.620000</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+
+
+#### 6. Evolución de  variables numéricas por año
+
+
+```python
+for columna in float_cols:
+    x_var = "sum({})".format(columna)
+    df.groupBy("year").sum(columna).orderBy("year", ascending=True).toPandas().plot(kind='bar', x='year', y=x_var)
+```
+
+
+    
+![png](output_17_0.png)
+    
+
+
+
+    
+![png](output_17_1.png)
+    
+
+
+
+    
+![png](output_17_2.png)
+    
+
+
+
+    
+![png](output_17_3.png)
+    
+
+
+
+    
+![png](output_17_4.png)
+    
+
+
+
+    
+![png](output_17_5.png)
+    
+
+
 
 ```python
 
 ```
+
