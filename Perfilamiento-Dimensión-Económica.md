@@ -136,11 +136,22 @@ for name in df.columns:
 
 
 ```python
-from pyspark.ml.feature import Imputer
+from pyspark.sql.functions import avg, col, when
+from pyspark.sql.window import Window
 
-imputer = Imputer(inputCols=float_cols, outputCols=float_cols).setStrategy("mean")
+def fill_mean_grouped(df, numeric_col, grouped_col):
+    w = Window().partitionBy(grouped_col)
+    df = df.withColumn(numeric_col,when(col(numeric_col)<0,None).otherwise(col(numeric_col)))
+    df = df.withColumn(numeric_col,when(col(numeric_col).isNull(),avg(col(numeric_col)).over(w)).otherwise(col(numeric_col)))
+    
+    return df
 
-df = imputer.fit(df).transform(df)
+df = fill_mean_grouped(df, "pib", "year")
+df = fill_mean_grouped(df, "pib_cap", "year")
+df = fill_mean_grouped(df, "pib_trans", "year")
+df = fill_mean_grouped(df, "por_pib_com", "year")
+df = fill_mean_grouped(df, "por_pib_trans", "year")
+df = fill_mean_grouped(df, "coef_gini", "year")
 ```
 
 
