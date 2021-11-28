@@ -12,3 +12,4 @@
 * [Detalle de los requerimientos analíticos](Detalle-de-los-requerimientos-analíticos)
 * [Perfilamiento dimensión económica](Perfilamiento-Dimensión-Económica)
 * [Modelo multidimensional con nueva fuente](Modelo-Multidimensional-con-Nueva-Fuente)
+* [Tarea: Detalle de los requerimientos analíticos seleccionados]
