@@ -26,14 +26,13 @@ las dos fuentes de datos que utilizaremos para agregar a nuestro modelo ETL ser�
 
 la cantidad de registros que tienen ambas bases es de 612 observaciones, desagregadas por departamento y año.
 
-\begin{table}[]
-\begin{tabular}{|cl|}
-\hline
-\multicolumn{2}{|c|}{Dimensión Economíca} \\ \hline
-\multicolumn{1}{|c|}{\# Filas}     & 612  \\ \hline
-\multicolumn{1}{|c|}{\# Columnas}  & 8    \\ \hline
-\end{tabular}
-\end{table}
++----------------------+
+| Dimensión Economíca  |
++--------------+-------+
+|    # Filas   | 612   |
++--------------+-------+
+|  # Columnas  | 8     |
++--------------+-------+
 
 
 
