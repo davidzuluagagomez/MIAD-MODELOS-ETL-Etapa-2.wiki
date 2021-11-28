@@ -19,3 +19,21 @@ La fuente de datos contiene información demográfica de departamento en periodo
 
 La fuente de datos contiene información climatológica de las estaciones de precipitación ubicadas en las distintas zonas del país, la información se encuentra mensual y cuenta con variables como lo son el Departamento, Municipio, Latitud y Longitud de la ubicación del sensor, Fecha de la observación, valor observado, Nombre estación, Zona Hidrográfica, Descripción, Unidad de Medida. Esta información permitirá realizar análisis espacio temporales y mapas de calor sobre la información de vuelos y aeropuertos con la que se cuenta, además de generar tableros de control de mapas mostrando las asociaciones de las fechas de los vuelos y las precipitaciones generadas en el país, por ejemplo, se puede analizar esta información en los diferentes meses del año y encontrar patrones que no se ven a simple vista asociados a la información.      
 
+
+## Análisis descriptivo de fuentes de datos seleccionadas.
+
+las dos fuentes de datos que utilizaremos para agregar a nuestro modelo ETL serán, la dimensión Económica y dimensión Demográfica.
+
+la cantidad de registros que tienen ambas bases es de 612 observaciones, desagregadas por departamento y año.
+
+\begin{table}[]
+\begin{tabular}{|cl|}
+\hline
+\multicolumn{2}{|c|}{Dimensión Economíca} \\ \hline
+\multicolumn{1}{|c|}{\# Filas}     & 612  \\ \hline
+\multicolumn{1}{|c|}{\# Columnas}  & 8    \\ \hline
+\end{tabular}
+\end{table}
+
+
+
