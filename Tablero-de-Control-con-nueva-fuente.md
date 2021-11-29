@@ -4,4 +4,4 @@
 **Estudiante:** Jornay David Zuluaga Gomez-**Código:** 202120970  
 
 ## Presentación del tablero de control
-Como se justificó en Perfilamiento dimensión económica[https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/wiki/Modelo-Multidimensional-con-Nueva-Fuente], la dimensión económica
+Como se justificó en Perfilamiento dimensión económica [https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/wiki/Modelo-Multidimensional-con-Nueva-Fuente], la dimensión económica
