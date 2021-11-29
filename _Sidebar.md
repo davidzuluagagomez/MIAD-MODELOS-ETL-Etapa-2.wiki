@@ -13,4 +13,4 @@
 * [Perfilamiento dimensión económica](Perfilamiento-Dimensión-Económica)
 * [Modelo multidimensional con nueva fuente](Modelo-Multidimensional-con-Nueva-Fuente)
 * [Detalle de los requerimientos analíticos seleccionados](Detalle-de-los-requerimientos-analíticos-seleccionados)
-* [Tablero de control con nueva fuente](Detalle-de-los-requerimientos-analíticos-seleccionados)
+* [Tablero de control con nueva fuente](Tablero-de-Control-con-nueva-fuente)
