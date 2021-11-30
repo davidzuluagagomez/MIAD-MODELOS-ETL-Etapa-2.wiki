@@ -491,3 +491,5 @@ A continuación se puede observar imágenes de la documentación de nuevos anál
 ![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/nuevas_fuentes/Requerimiento%20Analitico%201.PNG)
 
 ![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/nuevas_fuentes/Requerimiento%20Analitico%202.PNG)
+
+https://uniandes.padlet.org/miadvirtualmde/f3wmt7riahy36tcn
