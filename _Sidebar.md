@@ -9,7 +9,5 @@
 * [Proceso ETL Etapa 2](ETL-Etapa-2)
 ### Semana 7
 * [Integración de fuentes de datos y propuestas de nuevos análisis](Integración-de-fuentes-de-datos-y-propuestas-de-nuevos-análisis)
-* [Perfilamiento dimensión económica](Perfilamiento-Dimensión-Económica)
-* [Modelo multidimensional con nueva fuente](Modelo-Multidimensional-con-Nueva-Fuente)
 * [Detalle de los requerimientos analíticos seleccionados](Detalle-de-los-requerimientos-analíticos-seleccionados)
 * [Tablero de control con nueva fuente](Tablero-de-Control-con-nueva-fuente)
