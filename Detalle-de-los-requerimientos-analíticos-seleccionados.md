@@ -3,6 +3,20 @@
 **Estudiante:** Ricardo Andrés Ibarra Bolívar-**Código:** 202120931  
 **Estudiante:** Jornay David Zuluaga Gomez-**Código:** 202120970  
 
+## Documentación de nuevos análisis
+
+A continuación se puede observar imágenes de la documentación de nuevos análisis basados en la nueva dimensión creada.
+
+![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/nuevas_fuentes/Requerimiento%20Analitico%201.PNG)
+
+![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/nuevas_fuentes/Requerimiento%20Analitico%202.PNG)
+
+Ubicación del archivo en Padlet:
+
+https://uniandes.padlet.org/miadvirtualmde/f3wmt7riahy36tcn
+
+Basados en los análisis propuestos se pueden tomar algunas decisiones o acciones en la organización como lo son analizar el comportamiento de la infraestructura de los aeropuertos a partir de las variables macroeconomicas como lo son el PIB e índice de Gini, esta variable puede dar indicios del crecimiento y progreso de las regiones y de sus aeropuertos, además de evaluar el volumen de carga y pasajeros transportados en un rango de fecha. Lo cual es importante ya que se puede generar alertas y pronósticos a futura de aeropuertos a los cuales su infraestructura y capacidad se encuentran al máximo y generar sugerencia de crecimiento hacia el futuro.
+
 ## Mockups asociados a los análisis propuestos
 <br>
 Para la propuesta de tablero de control se propone definir 2 secciones, la primera contiene datos propios de la infraestructura de vuelos y aeropuertos, donde se relacionan graficos de diferentes KPIs que describen el comportamiento del flujo de pasajeros y cargas a través del tiempo en los distintos lugares geográficos. Para Esto se hará uso de gráficos de barras, de lineas y un mapa con el cual el usuario podrá rápidamente relacionar los datos geograficamente e identificar los lugares con mayor tráfico aéreo.
