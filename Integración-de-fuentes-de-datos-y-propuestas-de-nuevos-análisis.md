@@ -488,6 +488,6 @@ Vale aclarar que la relación entre la dimensión aeropuerto y la dimensión eco
 
 A continuación se puede observar imágenes de la documentación de nuevos análisis basados en la nueva dimensión creada.
 
-![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/nuevas_fuentes/Requerimiento Analitico 1.PNG)
+![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/nuevas_fuentes/Requerimiento%20Analitico%201.PNG)
 
-![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/nuevas_fuentes/Requerimiento Analitico 2.PNG)
+![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/nuevas_fuentes/Requerimiento%20Analitico%202.PNG)
