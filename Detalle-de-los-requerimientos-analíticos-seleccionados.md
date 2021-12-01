@@ -49,3 +49,7 @@ Esta segunda columna de gráficas muestra la misma información de la primera, p
 ### PIB y tabla de hechos
 La tercera columna de gráficas relaciona el PIB año a año con indicadores extraídos de la tabla de hechos: número de vuelos, número de pasajeros y carga transportada. Se observa una estrecha relación entre estos indicadores y el PIB.
 ![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/nuevas_fuentes/pib_vs.JPG)
+
+### Diagrama ETL
+
+![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/nuevas_fuentes/Requerimiento%20Analitico%203.PNG)
