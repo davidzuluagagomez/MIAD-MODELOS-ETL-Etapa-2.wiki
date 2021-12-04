@@ -89,4 +89,16 @@ CREATE TABLE fact_vuelo (
     FOREIGN KEY (date_key) REFERENCES fecha(date),
     FOREIGN KEY (tipo_vuelo_key) REFERENCES tipo_vuelo(tipo_vuelo_key),
     FOREIGN KEY (empresa_key) REFERENCES empresa(empresa_key));
+
+CREATE TABLE dim_economica (
+   id_economica INT,
+   departamento VARCHAR(255),
+   ano FLOAT,
+   pib FLOAT,
+   pib_cap FLOAT,
+   pib_trans FLOAT,
+   por_pib_com FLOAT,
+   por_pib_trans FLOAT,
+   coef_gini FLOAT,
+   PRIMARY KEY (id_economica));
 ```
