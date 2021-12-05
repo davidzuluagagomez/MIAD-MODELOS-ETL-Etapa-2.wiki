@@ -31,7 +31,7 @@ CREATE TABLE tipo_vuelo(
 
 CREATE TABLE aeropuerto (
 
-	historia_key INT NOT NULL,
+	aeropuerto_key INT NOT NULL,
 	sigla VARCHAR(255) NOT NULL UNIQUE,
 	nombre VARCHAR(255),
 	municipio VARCHAR(255),
