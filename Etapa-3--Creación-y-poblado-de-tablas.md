@@ -51,8 +51,7 @@ CREATE TABLE aeropuerto (
 	gcd_departamento VARCHAR(255),
 	gcd_municipio VARCHAR(255),
 	Ano VARCHAR(255),
-        vigencia INT,
-        actual INT
+
         PRIMARY KEY(aeropuerto_key),
         FOREIGN KEY (sigla) REFERENCES aeropuerto(sigla));
 
