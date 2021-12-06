@@ -32,3 +32,10 @@ En esta etapa de la arquitectura del proyecto se aplican el conjunto de reglas y
 
 En esta ultima etapa de la arquitectura del proyecto se realizan los reportes y análisis requeridos por parte del cliente o del negocio,  estos análisis generados fueron cubos de OLAP y tableros de control en la herramienta de Power BI. Entre los resultados que se observaran mas adelantes en el tablero de control se pueden identificar las respuestas a las preguntas iniciales realizadas por Infraestructura Visible, así como unos análisis adicionales propuesto por el grupo de trabajo sobre la dimensión económica.
 
+## Tablero de Control sobre el Proyecto Final
+
+A continuación se puede observar imágenes de la documentación de nuevos análisis basados en la nueva dimensión creada.
+
+![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/nuevas_fuentes/Requerimiento%20Analitico%201.PNG)
+
+![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/nuevas_fuentes/Requerimiento%20Analitico%202.PNG)
