@@ -1,4 +1,4 @@
-### Proyecto Final Modelos ETL
+# Proyecto Final Modelos ETL
 
 ## Diagrama Modelo Multidimensional
 
@@ -12,23 +12,23 @@ Se puede observar primero la tabla de Hechos, la cual esta asociada a las variab
 
 ![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/nuevas_fuentes/Diagrama%20Arquitectura.jpeg)
 
-# Data Acquisition Later
+### Data Acquisition Later
 
 En esta etapa de la arquitectura del proyecto se realiza la obtención y descarga de los datos. La información se obtiene principalmente de dos fuentes, la primera es Infraestructura visible quienes son el cliente y con el fin de obtener análisis sobre estos datos y construir un modelo ETL suministran las tablas con la información de vuelos, aeropuertos, cobertura. La segunda fuente de datos es la página web datos.gov.co donde se obtuvo la dimensión económica la cual es una nueva fuente de datos integrada, con el fin de obtener nuevos análisis relacionados a laeconomia de las distintas regiones y relacionarla con la información de vuelos y aeropuertos.
 
-# Staging Área
+### Staging Área
 
 En esta etapa de la arquitectura del proyecto se realiza el procesamiento, tratamiento y transformaciones necesarias para limpiar la información (Eliminación de duplicados, datos faltantes, renombrar variables, filtros, caracteres extraños, perfilamiento, estadísticas descripticas, etc.). Esta etapa se realizo en Spark y Python. Al final los datos son transformados a formatos adecuados para poder ser cargados con el fin de integrarlos más adelante y almacenarlos en una bodega de datos. 
 
-# Data Warehouse
+### Data Warehouse
 
 En esta etapa de la arquitectura del proyecto se integran las diferentes dimensiones y las tablas de hechos en bases de datos de Microsoft SQL Server, donde se crean las relaciones entre las diferentes fuentes por medio de llaves.
 
-# Bussines Transformation Layer 
+### Bussines Transformation Layer 
 
 En esta etapa de la arquitectura del proyecto se aplican el conjunto de reglas y procesos establecidos sobre los datos como lo son encoding, transformaciones, creación de variables, marcas, etc. Todo esto para que la información sea establecida de una manera adecuada para la ultima capa la cual es el análisis.
 
-# Reportes y Análisis (Quedo mal el nombre en el gráfico).
+### Reportes y Análisis (Quedo mal el nombre en el gráfico).
 
 En esta ultima etapa de la arquitectura del proyecto se realizan los reportes y análisis requeridos por parte del cliente o del negocio,  estos análisis generados fueron cubos de OLAP y tableros de control en la herramienta de Power BI. Entre los resultados que se observaran mas adelantes en el tablero de control se pueden identificar las respuestas a las preguntas iniciales realizadas por Infraestructura Visible, así como unos análisis adicionales propuesto por el grupo de trabajo sobre la dimensión económica.
 
