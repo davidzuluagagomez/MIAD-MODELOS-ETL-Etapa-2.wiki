@@ -1,5 +1,10 @@
 # Proyecto Final Modelos ETL
 
+**Estudiante:** Juan Sebastian Delgado-**Código:** 201920046  
+**Estudiante:** Cristian Jiovani Herrera Almanza-**Código:** 202121440  
+**Estudiante:** Ricardo Andrés Ibarra Bolívar-**Código:** 202120931  
+**Estudiante:** Jornay David Zuluaga Gomez-**Código:** 202120970  
+
 ## Diagrama Modelo Multidimensional
 
 El modelo multidimensional propuesto para el proceso ETL es el siguiente:
@@ -67,4 +72,12 @@ Para mas información se puede ingresar a los siguientes enlaces para observar u
 [[descarga tablero de control|https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/tablero_final%20Modelado%20de%20datos%20y%20ETL.pbix]]
 
 [[Versión en la web tablero de control|https://app.powerbi.com/groups/me/reports/f2b5ca9c-6a2f-4b0d-aa3f-d6896fb70464/ReportSectionb674cf06d6752ba80792]]
+
+### link Evaluación de pares en Padlet
+
+[[Evaluación grupo 21|https://uniandes.padlet.org/miadvirtualmde/ra9u17mr6swgm3qv]]
+
+a continuación mostramos el pantallazo de la retroalimentación.
+
+![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/retroalimentacion%20grupo%2021.PNG)
 
