@@ -57,3 +57,11 @@ En la parte superior derecha nos muestra el mapa de Colombia con todos los aerop
 ![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/nuevas_fuentes/Tablero_PIB.PNG)
 
 Basados en los análisis propuestos se pueden tomar algunas decisiones o acciones en la organización como lo son analizar el comportamiento de la infraestructura de los aeropuertos a partir de las variables macroeconómicas como lo son el PIB e índice de Gini, esta variable puede dar indicios del crecimiento y progreso de las regiones y de sus aeropuertos, además de evaluar el volumen de carga y pasajeros transportados en un rango de fecha. Lo cual es importante ya que se puede generar alertas y pronósticos a futura de aeropuertos a los cuales su infraestructura y capacidad se encuentran al máximo y generar sugerencia de crecimiento hacia el futuro.
+
+### Link Video y Tablero de Control
+
+Para mas información se puede ingresar a los siguientes enlaces para observar un video gerencial realizado para Infraestructura Visible sobre los análisis solicitados, además también se pude tener acceso al tablero de control para un análisis mas detallado.
+
+https://youtu.be/EeyoGSD7du8
+
+https://app.powerbi.com/groups/me/reports/f2b5ca9c-6a2f-4b0d-aa3f-d6896fb70464/ReportSectionb674cf06d6752ba80792
