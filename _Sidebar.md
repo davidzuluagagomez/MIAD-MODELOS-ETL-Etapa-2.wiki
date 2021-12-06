@@ -12,4 +12,4 @@
 * [Detalle de los requerimientos analíticos seleccionados](Detalle-de-los-requerimientos-analíticos-seleccionados)
 * [Tablero de control con nueva fuente](Tablero-de-Control-con-nueva-fuente)
 ### Semana 8
-* [Proyecto Final](Proyecto-Final)
+* [Proyecto Final](Proyecto-Final-Modelos-ETL)
