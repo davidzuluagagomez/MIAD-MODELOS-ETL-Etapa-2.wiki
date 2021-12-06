@@ -14,7 +14,7 @@ Se puede observar primero la tabla de Hechos, la cual esta asociada a las variab
 
 ### Data Acquisition Later
 
-En esta etapa de la arquitectura del proyecto se realiza la obtención y descarga de los datos. La información se obtiene principalmente de dos fuentes, la primera es Infraestructura visible quienes son el cliente y con el fin de obtener análisis sobre estos datos y construir un modelo ETL suministran las tablas con la información de vuelos, aeropuertos, cobertura. La segunda fuente de datos es la página web [[#https://www.datos.gov.co/|datos.gov.co]] donde se obtuvo la dimensión económica la cual es una nueva fuente de datos integrada, con el fin de obtener nuevos análisis relacionados a laeconomia de las distintas regiones y relacionarla con la información de vuelos y aeropuertos.
+En esta etapa de la arquitectura del proyecto se realiza la obtención y descarga de los datos. La información se obtiene principalmente de dos fuentes, la primera es Infraestructura visible quienes son el cliente y con el fin de obtener análisis sobre estos datos y construir un modelo ETL suministran las tablas con la información de vuelos, aeropuertos, cobertura. La segunda fuente de datos es la página web [[#datos.gov.co|https://www.datos.gov.co/]] donde se obtuvo la dimensión económica la cual es una nueva fuente de datos integrada, con el fin de obtener nuevos análisis relacionados a laeconomia de las distintas regiones y relacionarla con la información de vuelos y aeropuertos.
 
 ### Staging Área
 
