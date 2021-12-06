@@ -34,8 +34,12 @@ En esta ultima etapa de la arquitectura del proyecto se realizan los reportes y 
 
 ## Tablero de Control sobre el Proyecto Final
 
-A continuación se puede observar imágenes de la documentación de nuevos análisis basados en la nueva dimensión creada.
+A continuación se puede observar imágenes de la documentación de nuevos análisis basados en la nueva dimensión creada, estos análisis se verán reflejados en el tablero de control sumado a los análisis propuestos por Infraestructura Visible.
 
 ![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/nuevas_fuentes/Requerimiento%20Analitico%201.PNG)
 
 ![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/nuevas_fuentes/Requerimiento%20Analitico%202.PNG)
+
+![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/nuevas_fuentes/Tablero_Vuelos.PNG)
+
+![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/nuevas_fuentes/Tablero_PIB.PNG)
