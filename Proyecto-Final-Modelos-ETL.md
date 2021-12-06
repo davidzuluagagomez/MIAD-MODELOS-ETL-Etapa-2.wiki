@@ -62,6 +62,8 @@ Basados en los análisis propuestos se pueden tomar algunas decisiones o accione
 
 Para mas información se puede ingresar a los siguientes enlaces para observar un video gerencial realizado para Infraestructura Visible sobre los análisis solicitados, además también se pude tener acceso al tablero de control para un análisis mas detallado.
 
-https://youtu.be/EeyoGSD7du8
+[[Link Video tablero de control final|https://youtu.be/EeyoGSD7du8]]
 
-https://app.powerbi.com/groups/me/reports/f2b5ca9c-6a2f-4b0d-aa3f-d6896fb70464/ReportSectionb674cf06d6752ba80792
+[[Versión en la web tablero de control|https://app.powerbi.com/groups/me/reports/f2b5ca9c-6a2f-4b0d-aa3f-d6896fb70464/ReportSectionb674cf06d6752ba80792]]
+
+[[descarga tablero de control|https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/tablero_final%20Modelado%20de%20datos%20y%20ETL.pbix]]
