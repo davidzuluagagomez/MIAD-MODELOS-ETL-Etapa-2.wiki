@@ -40,6 +40,20 @@ A continuación se puede observar imágenes de la documentación de nuevos anál
 
 ![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/nuevas_fuentes/Requerimiento%20Analitico%202.PNG)
 
+El tablero de control esta dividido en dos partes, una parte contempla los análisis requeridos por parte de Infraestructura Visible y la segunda parte son los análisis propuestos a partir de la dimensión económica.
+
+### Tablero de Control Vuelos y Aeropuertos
+
 ![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/nuevas_fuentes/Tablero_Vuelos.PNG)
 
+El tablero de control que tenemos muestra una evolución de los vuelos año a año desde el 2010 hasta el 2018, se puede ver como ha evolucionado en aumento la cantidad de pasajeros transportados a lo largo de estos años igual que la carga ofrecida. Hicimos también en las gráficas de barras una división por el aeropuerto de origen y como se distribuye en cada año.
+
+Con el tablero de control podemos determinar la relación entre las sillas disponibles y la cantidad de pasajeros a lo largo del tiempo, también se ve la evolución que se tiene con la carga abordo y la carga ofrecida en los aviones, la última nos muestra como casi toda la carga ofrecida ha sido utilizada en estos años.
+
+En la parte superior derecha nos muestra el mapa de Colombia con todos los aeropuertos que se encuentran en el país, vemos como hay una fuerte concentración en la región andina, al seleccionar cada uno de estos puntos, podemos ver cómo cambian todos los demás gráficos de la página 1.
+
+### Tablero de Control Sobre Dimensión Económica
+
 ![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/nuevas_fuentes/Tablero_PIB.PNG)
+
+Basados en los análisis propuestos se pueden tomar algunas decisiones o acciones en la organización como lo son analizar el comportamiento de la infraestructura de los aeropuertos a partir de las variables macroeconómicas como lo son el PIB e índice de Gini, esta variable puede dar indicios del crecimiento y progreso de las regiones y de sus aeropuertos, además de evaluar el volumen de carga y pasajeros transportados en un rango de fecha. Lo cual es importante ya que se puede generar alertas y pronósticos a futura de aeropuertos a los cuales su infraestructura y capacidad se encuentran al máximo y generar sugerencia de crecimiento hacia el futuro.
