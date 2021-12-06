@@ -64,6 +64,7 @@ Para mas información se puede ingresar a los siguientes enlaces para observar u
 
 [[Link Video tablero de control final|https://youtu.be/EeyoGSD7du8]]
 
+[[descarga tablero de control|https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/tablero_final%20Modelado%20de%20datos%20y%20ETL.pbix]]
+
 [[Versión en la web tablero de control|https://app.powerbi.com/groups/me/reports/f2b5ca9c-6a2f-4b0d-aa3f-d6896fb70464/ReportSectionb674cf06d6752ba80792]]
 
-[[descarga tablero de control|https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/tablero_final%20Modelado%20de%20datos%20y%20ETL.pbix]]
