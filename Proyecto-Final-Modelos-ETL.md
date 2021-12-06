@@ -10,4 +10,4 @@ Se puede observar primero la tabla de Hechos, la cual esta asociada a las variab
 
 ## Diagrama Arquitectura de Componentes del Proyecto
 
-![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/images/nuevas_fuentes/Diagrama Arquitectura.jpeg)
+![png](https://github.com/davidzuluagagomez/MIAD-MODELOS-ETL-Etapa-2/blob/main/images/nuevas_fuentes/Diagrama%20Arquitectura.jpeg)
